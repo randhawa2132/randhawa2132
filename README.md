@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Sukh Randhawa, web developer and graphic designer">
+<picture><img src="banner.png" alt="Sukh Randhawa, web developer and graphic designer"></picture>
 
 # Hi, I'm Sukh Randhawa
 
@@ -45,66 +45,35 @@ Stores taught me the hard parts: tax rules, stock, wholesale prices, and fixing 
 
 **Frontend**
 
-<img src="badges/html.svg" height="34" alt="HTML">
-<img src="badges/css.svg" height="34" alt="CSS">
-<img src="badges/javascript.svg" height="34" alt="JavaScript">
-<img src="badges/typescript.svg" height="34" alt="TypeScript">
-<img src="badges/react.svg" height="34" alt="React">
-<img src="badges/next-js.svg" height="34" alt="Next.js">
-<img src="badges/bootstrap.svg" height="34" alt="Bootstrap">
-<img src="badges/sass.svg" height="34" alt="Sass">
-<img src="badges/jquery.svg" height="34" alt="jQuery">
+<p><picture><img src="badges/html.svg" height="34" alt="HTML"></picture> <picture><img src="badges/css.svg" height="34" alt="CSS"></picture> <picture><img src="badges/javascript.svg" height="34" alt="JavaScript"></picture> <picture><img src="badges/typescript.svg" height="34" alt="TypeScript"></picture> <picture><img src="badges/react.svg" height="34" alt="React"></picture> <picture><img src="badges/next-js.svg" height="34" alt="Next.js"></picture> <picture><img src="badges/bootstrap.svg" height="34" alt="Bootstrap"></picture> <picture><img src="badges/sass.svg" height="34" alt="Sass"></picture> <picture><img src="badges/jquery.svg" height="34" alt="jQuery"></picture></p>
 
 **Backend**
 
-<img src="badges/php.svg" height="34" alt="PHP">
-<img src="badges/laravel.svg" height="34" alt="Laravel">
-<img src="badges/node-js.svg" height="34" alt="Node.js">
-<img src="badges/express.svg" height="34" alt="Express">
-<img src="badges/python.svg" height="34" alt="Python">
-<img src="badges/fastapi.svg" height="34" alt="FastAPI">
+<p><picture><img src="badges/php.svg" height="34" alt="PHP"></picture> <picture><img src="badges/laravel.svg" height="34" alt="Laravel"></picture> <picture><img src="badges/node-js.svg" height="34" alt="Node.js"></picture> <picture><img src="badges/express.svg" height="34" alt="Express"></picture> <picture><img src="badges/python.svg" height="34" alt="Python"></picture> <picture><img src="badges/fastapi.svg" height="34" alt="FastAPI"></picture></p>
 
 **Stores and CMS**
 
-<img src="badges/woocommerce.svg" height="34" alt="WooCommerce">
-<img src="badges/wordpress.svg" height="34" alt="WordPress">
-<img src="badges/shopify.svg" height="34" alt="Shopify">
+<p><picture><img src="badges/woocommerce.svg" height="34" alt="WooCommerce"></picture> <picture><img src="badges/wordpress.svg" height="34" alt="WordPress"></picture> <picture><img src="badges/shopify.svg" height="34" alt="Shopify"></picture></p>
 
 **Databases**
 
-<img src="badges/mysql.svg" height="34" alt="MySQL">
-<img src="badges/mariadb.svg" height="34" alt="MariaDB">
-<img src="badges/postgresql.svg" height="34" alt="PostgreSQL">
-<img src="badges/sqlite.svg" height="34" alt="SQLite">
+<p><picture><img src="badges/mysql.svg" height="34" alt="MySQL"></picture> <picture><img src="badges/mariadb.svg" height="34" alt="MariaDB"></picture> <picture><img src="badges/postgresql.svg" height="34" alt="PostgreSQL"></picture> <picture><img src="badges/sqlite.svg" height="34" alt="SQLite"></picture></p>
 
 **Servers**
 
-<img src="badges/linux.svg" height="34" alt="Linux">
-<img src="badges/docker.svg" height="34" alt="Docker">
-<img src="badges/nginx.svg" height="34" alt="Nginx">
-<img src="badges/caddy.svg" height="34" alt="Caddy">
-<img src="badges/cloudflare.svg" height="34" alt="Cloudflare">
+<p><picture><img src="badges/linux.svg" height="34" alt="Linux"></picture> <picture><img src="badges/docker.svg" height="34" alt="Docker"></picture> <picture><img src="badges/nginx.svg" height="34" alt="Nginx"></picture> <picture><img src="badges/caddy.svg" height="34" alt="Caddy"></picture> <picture><img src="badges/cloudflare.svg" height="34" alt="Cloudflare"></picture></p>
 
 **Design**
 
-<img src="badges/photoshop.svg" height="34" alt="Photoshop">
-<img src="badges/illustrator.svg" height="34" alt="Illustrator">
-<img src="badges/dimension.svg" height="34" alt="Dimension">
-<img src="badges/blender.svg" height="34" alt="Blender">
-<img src="badges/figma.svg" height="34" alt="Figma">
+<p><picture><img src="badges/photoshop.svg" height="34" alt="Photoshop"></picture> <picture><img src="badges/illustrator.svg" height="34" alt="Illustrator"></picture> <picture><img src="badges/dimension.svg" height="34" alt="Dimension"></picture> <picture><img src="badges/blender.svg" height="34" alt="Blender"></picture> <picture><img src="badges/figma.svg" height="34" alt="Figma"></picture></p>
 
 **Mobile and tools**
 
-<img src="badges/android.svg" height="34" alt="Android">
-<img src="badges/capacitor.svg" height="34" alt="Capacitor">
-<img src="badges/git.svg" height="34" alt="Git">
-<img src="badges/vite.svg" height="34" alt="Vite">
-<img src="badges/vs-code.svg" height="34" alt="VS Code">
+<p><picture><img src="badges/android.svg" height="34" alt="Android"></picture> <picture><img src="badges/capacitor.svg" height="34" alt="Capacitor"></picture> <picture><img src="badges/git.svg" height="34" alt="Git"></picture> <picture><img src="badges/vite.svg" height="34" alt="Vite"></picture> <picture><img src="badges/vs-code.svg" height="34" alt="VS Code"></picture></p>
 
 **AI**
 
-<img src="badges/claude-code.svg" height="34" alt="Claude Code">
-<img src="badges/codex.svg" height="34" alt="Codex">
+<p><picture><img src="badges/claude-code.svg" height="34" alt="Claude Code"></picture> <picture><img src="badges/codex.svg" height="34" alt="Codex"></picture></p>
 
 ## Get in touch
 
