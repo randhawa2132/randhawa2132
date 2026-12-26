@@ -39,7 +39,6 @@ Stores taught me the hard parts: tax rules, stock, wholesale prices, and fixing 
 - **Design:** launch campaigns, banners, posters, merchandise and 3D product scenes
 - **Web and Android apps:** from the first design to the server they run on
 - **Servers:** setup, security, speed, backups and monitoring
-- **AI:** I build with Claude Code and Codex, and add AI features to apps
 
 ## Tech stack
 
